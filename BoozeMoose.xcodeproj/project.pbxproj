@@ -1,0 +1,535 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		08825CE78BE73FF4CB3319A4 /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6E2138CEFD337D888ED3576 /* GameView.swift */; };
+		0E98D557F311D287C081D37B /* TurnView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 786FC8092E76594B28BA12FD /* TurnView.swift */; };
+		114D36357E7D31655B5BC14B /* SpeedTapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E40B790E933008E4774621E /* SpeedTapView.swift */; };
+		1A27E5C4FA9A29DDD4DB4C74 /* WouldYouRatherView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C0CCDE6633802AB32954ACB /* WouldYouRatherView.swift */; };
+		1B309434D371C17746AC6482 /* ProfilePic.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A992FC3D4A5E4906F9137F /* ProfilePic.swift */; };
+		1ED13FEE1370A56F7D593A8A /* NetworkMessages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 542EA3BFF87A29755ED523A6 /* NetworkMessages.swift */; };
+		215895DDA946CD8A6473AD4B /* RuleCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A4A04728E077A99E108167D /* RuleCardView.swift */; };
+		21F45C29043A9A9FEB035D61 /* RoundResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8BD97E0A82D4A6AC739CBD8 /* RoundResultView.swift */; };
+		335B997BA275C83FA874A7DC /* GameViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C661FD5D8C48670B957A2765 /* GameViewModel.swift */; };
+		38150A7CB1D807179081681D /* ReactionTestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A089C4E00DC1C40D8216A3E /* ReactionTestView.swift */; };
+		515C4AF0B190876A4E7A996A /* PlayerTitle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83E005D8423AD3A5BDB5B995 /* PlayerTitle.swift */; };
+		589082D720D8A0A56DEA033E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0A8E9B7D868E53BAB9623981 /* Assets.xcassets */; };
+		5A04D3A2CF41C77E86E2F2A7 /* SoundManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E30798F3F4B76950D79CC247 /* SoundManager.swift */; };
+		5F4840780B9BBB61D00DCB24 /* MainMenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F940F32C56FA3E6E426409DB /* MainMenuView.swift */; };
+		6B5F7AC84AB1DE6CD7DA7854 /* LeaderboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6C930BBD09BCD80F87F6C4A /* LeaderboardView.swift */; };
+		6D133DD10BCB395616DD5DCF /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63F4679704D711A95D27205A /* RootView.swift */; };
+		6DB243C4F317EABF7CA46A54 /* BoozeMooseApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2AE8663DDB52234E4858E42 /* BoozeMooseApp.swift */; };
+		8104F71659B1E0D3229661AE /* AgeDisclaimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FB1A5FABD92F5094B5AD229 /* AgeDisclaimerView.swift */; };
+		92B0DE0FEA63B158399DD726 /* GameState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 856DC501B64C11EFB96F8113 /* GameState.swift */; };
+		992CA7918D96C94283E0A715 /* MiniGameContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D2977FFBED0D6679099CA51 /* MiniGameContainerView.swift */; };
+		9AC48576ED3DAC7A4D453D42 /* MiniGameResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54479523703700E50AD9DEBD /* MiniGameResultView.swift */; };
+		AB95CBC670043CFA343E0A06 /* TurnIntroView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB0DC2F407B1AF7D2A16EA7B /* TurnIntroView.swift */; };
+		ADB8A6B81BABC7D260224F1D /* ConfettiView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10E9EB8E99FB5503ADDE19C /* ConfettiView.swift */; };
+		AE448ACCA62BC54876231500 /* Player.swift in Sources */ = {isa = PBXBuildFile; fileRef = 013D01CB7429607B368BB3EA /* Player.swift */; };
+		B6494BCD8E37B8322B67B313 /* TiltBalanceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DE9625E51B80869089F9270 /* TiltBalanceView.swift */; };
+		B91774BED1133B47FC530501 /* GameEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5870AB12036541D053619DDF /* GameEngine.swift */; };
+		BDE0390C762A0BA844F2A887 /* ProfilePicSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4A706402014F5D3E45EA02C /* ProfilePicSelectionView.swift */; };
+		C29701BE371B0FA175887F07 /* AnimatedBackgroundView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBEF687A7CB746BC22A11FCB /* AnimatedBackgroundView.swift */; };
+		CB748187914745BF0DEDBC08 /* BoozeMooseEventView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20120008B9D90DEF32002FE3 /* BoozeMooseEventView.swift */; };
+		CFB13EB97326723A9B7A9B7F /* GulpDistributionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C661F6184A0941FF64F79F56 /* GulpDistributionView.swift */; };
+		D39FAD4C6FF1534DD309A81B /* MultipeerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A12A331BE74387E900FD93BF /* MultipeerService.swift */; };
+		DBD0C3024007526E7AA4A47E /* LobbyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAA02F82A83201AD95965E20 /* LobbyView.swift */; };
+		DED36CE579E656251E690098 /* JoinPartyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8382F6B7A39ECF9CA975B35 /* JoinPartyView.swift */; };
+		E452C5706A5E6C317F77414E /* GameOverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E4FE86FA695519AE4626DE8 /* GameOverView.swift */; };
+		FAAABFCC788AF388DEF431B1 /* HostSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4A4364D17ED14C91BAC7E19 /* HostSetupView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		013D01CB7429607B368BB3EA /* Player.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Player.swift; sourceTree = "<group>"; };
+		0A8E9B7D868E53BAB9623981 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1A4A04728E077A99E108167D /* RuleCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuleCardView.swift; sourceTree = "<group>"; };
+		20120008B9D90DEF32002FE3 /* BoozeMooseEventView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoozeMooseEventView.swift; sourceTree = "<group>"; };
+		2E4FE86FA695519AE4626DE8 /* GameOverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameOverView.swift; sourceTree = "<group>"; };
+		3C0CCDE6633802AB32954ACB /* WouldYouRatherView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WouldYouRatherView.swift; sourceTree = "<group>"; };
+		4FB1A5FABD92F5094B5AD229 /* AgeDisclaimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgeDisclaimerView.swift; sourceTree = "<group>"; };
+		542EA3BFF87A29755ED523A6 /* NetworkMessages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkMessages.swift; sourceTree = "<group>"; };
+		54479523703700E50AD9DEBD /* MiniGameResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiniGameResultView.swift; sourceTree = "<group>"; };
+		5870AB12036541D053619DDF /* GameEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameEngine.swift; sourceTree = "<group>"; };
+		5D2977FFBED0D6679099CA51 /* MiniGameContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiniGameContainerView.swift; sourceTree = "<group>"; };
+		5DE9625E51B80869089F9270 /* TiltBalanceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TiltBalanceView.swift; sourceTree = "<group>"; };
+		63F4679704D711A95D27205A /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		782EBEF6A9803EA573B8BDA3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		786FC8092E76594B28BA12FD /* TurnView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TurnView.swift; sourceTree = "<group>"; };
+		7E40B790E933008E4774621E /* SpeedTapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeedTapView.swift; sourceTree = "<group>"; };
+		83E005D8423AD3A5BDB5B995 /* PlayerTitle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerTitle.swift; sourceTree = "<group>"; };
+		856DC501B64C11EFB96F8113 /* GameState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameState.swift; sourceTree = "<group>"; };
+		8A089C4E00DC1C40D8216A3E /* ReactionTestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReactionTestView.swift; sourceTree = "<group>"; };
+		A12A331BE74387E900FD93BF /* MultipeerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultipeerService.swift; sourceTree = "<group>"; };
+		A8382F6B7A39ECF9CA975B35 /* JoinPartyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JoinPartyView.swift; sourceTree = "<group>"; };
+		B10E9EB8E99FB5503ADDE19C /* ConfettiView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfettiView.swift; sourceTree = "<group>"; };
+		B2AE8663DDB52234E4858E42 /* BoozeMooseApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoozeMooseApp.swift; sourceTree = "<group>"; };
+		B6C930BBD09BCD80F87F6C4A /* LeaderboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeaderboardView.swift; sourceTree = "<group>"; };
+		C4A4364D17ED14C91BAC7E19 /* HostSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HostSetupView.swift; sourceTree = "<group>"; };
+		C661F6184A0941FF64F79F56 /* GulpDistributionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GulpDistributionView.swift; sourceTree = "<group>"; };
+		C661FD5D8C48670B957A2765 /* GameViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewModel.swift; sourceTree = "<group>"; };
+		D6E2138CEFD337D888ED3576 /* GameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameView.swift; sourceTree = "<group>"; };
+		D8BD97E0A82D4A6AC739CBD8 /* RoundResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoundResultView.swift; sourceTree = "<group>"; };
+		DBEF687A7CB746BC22A11FCB /* AnimatedBackgroundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimatedBackgroundView.swift; sourceTree = "<group>"; };
+		E25AD4066770B4C636FE7013 /* BoozeMoose.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BoozeMoose.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E30798F3F4B76950D79CC247 /* SoundManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundManager.swift; sourceTree = "<group>"; };
+		EB0DC2F407B1AF7D2A16EA7B /* TurnIntroView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TurnIntroView.swift; sourceTree = "<group>"; };
+		F0A992FC3D4A5E4906F9137F /* ProfilePic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfilePic.swift; sourceTree = "<group>"; };
+		F4A706402014F5D3E45EA02C /* ProfilePicSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfilePicSelectionView.swift; sourceTree = "<group>"; };
+		F940F32C56FA3E6E426409DB /* MainMenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainMenuView.swift; sourceTree = "<group>"; };
+		FAA02F82A83201AD95965E20 /* LobbyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LobbyView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0A698B704383D637CA7C80C5 /* Game */ = {
+			isa = PBXGroup;
+			children = (
+				20120008B9D90DEF32002FE3 /* BoozeMooseEventView.swift */,
+				D6E2138CEFD337D888ED3576 /* GameView.swift */,
+				C661F6184A0941FF64F79F56 /* GulpDistributionView.swift */,
+				D8BD97E0A82D4A6AC739CBD8 /* RoundResultView.swift */,
+				1A4A04728E077A99E108167D /* RuleCardView.swift */,
+				EB0DC2F407B1AF7D2A16EA7B /* TurnIntroView.swift */,
+				786FC8092E76594B28BA12FD /* TurnView.swift */,
+				3C0CCDE6633802AB32954ACB /* WouldYouRatherView.swift */,
+			);
+			path = Game;
+			sourceTree = "<group>";
+		};
+		2A24F1C4539C8AC1762640C3 /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				A12A331BE74387E900FD93BF /* MultipeerService.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		301C98EC7D375FE8988AEB84 /* Root */ = {
+			isa = PBXGroup;
+			children = (
+				63F4679704D711A95D27205A /* RootView.swift */,
+			);
+			path = Root;
+			sourceTree = "<group>";
+		};
+		459818941BFD778E810A2C2D /* Setup */ = {
+			isa = PBXGroup;
+			children = (
+				C4A4364D17ED14C91BAC7E19 /* HostSetupView.swift */,
+				A8382F6B7A39ECF9CA975B35 /* JoinPartyView.swift */,
+				F4A706402014F5D3E45EA02C /* ProfilePicSelectionView.swift */,
+			);
+			path = Setup;
+			sourceTree = "<group>";
+		};
+		48F9835DB429BF0C0C1CEB8B /* Menu */ = {
+			isa = PBXGroup;
+			children = (
+				4FB1A5FABD92F5094B5AD229 /* AgeDisclaimerView.swift */,
+				F940F32C56FA3E6E426409DB /* MainMenuView.swift */,
+			);
+			path = Menu;
+			sourceTree = "<group>";
+		};
+		4A3BC2E272164AFE657DBFCD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E25AD4066770B4C636FE7013 /* BoozeMoose.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4B5D1D2F9A64B40048C4294F /* Leaderboard */ = {
+			isa = PBXGroup;
+			children = (
+				2E4FE86FA695519AE4626DE8 /* GameOverView.swift */,
+				B6C930BBD09BCD80F87F6C4A /* LeaderboardView.swift */,
+			);
+			path = Leaderboard;
+			sourceTree = "<group>";
+		};
+		537A56F8F578228DB8545600 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				DBEF687A7CB746BC22A11FCB /* AnimatedBackgroundView.swift */,
+				B10E9EB8E99FB5503ADDE19C /* ConfettiView.swift */,
+				E30798F3F4B76950D79CC247 /* SoundManager.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		59BF50208A1B27924466A764 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				0A698B704383D637CA7C80C5 /* Game */,
+				4B5D1D2F9A64B40048C4294F /* Leaderboard */,
+				C33DED593FD4796109204A08 /* Lobby */,
+				48F9835DB429BF0C0C1CEB8B /* Menu */,
+				76DB62678D2F20ECB0E567FE /* MiniGames */,
+				301C98EC7D375FE8988AEB84 /* Root */,
+				459818941BFD778E810A2C2D /* Setup */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		5AA7D7902C8F6B59C0214F94 /* BoozeMoose */ = {
+			isa = PBXGroup;
+			children = (
+				B2AE8663DDB52234E4858E42 /* BoozeMooseApp.swift */,
+				782EBEF6A9803EA573B8BDA3 /* Info.plist */,
+				CA339AB17F3B8298297D56BF /* Models */,
+				2A24F1C4539C8AC1762640C3 /* Networking */,
+				8046D35FB01B3FA8FC15F779 /* Resources */,
+				537A56F8F578228DB8545600 /* Shared */,
+				D905B79BB53628901F695B66 /* ViewModels */,
+				59BF50208A1B27924466A764 /* Views */,
+			);
+			path = BoozeMoose;
+			sourceTree = "<group>";
+		};
+		76DB62678D2F20ECB0E567FE /* MiniGames */ = {
+			isa = PBXGroup;
+			children = (
+				5D2977FFBED0D6679099CA51 /* MiniGameContainerView.swift */,
+				54479523703700E50AD9DEBD /* MiniGameResultView.swift */,
+				8A089C4E00DC1C40D8216A3E /* ReactionTestView.swift */,
+				7E40B790E933008E4774621E /* SpeedTapView.swift */,
+				5DE9625E51B80869089F9270 /* TiltBalanceView.swift */,
+			);
+			path = MiniGames;
+			sourceTree = "<group>";
+		};
+		8046D35FB01B3FA8FC15F779 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				0A8E9B7D868E53BAB9623981 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		B7336B65E4D2B68B056D63AF = {
+			isa = PBXGroup;
+			children = (
+				5AA7D7902C8F6B59C0214F94 /* BoozeMoose */,
+				4A3BC2E272164AFE657DBFCD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C33DED593FD4796109204A08 /* Lobby */ = {
+			isa = PBXGroup;
+			children = (
+				FAA02F82A83201AD95965E20 /* LobbyView.swift */,
+			);
+			path = Lobby;
+			sourceTree = "<group>";
+		};
+		CA339AB17F3B8298297D56BF /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				5870AB12036541D053619DDF /* GameEngine.swift */,
+				856DC501B64C11EFB96F8113 /* GameState.swift */,
+				542EA3BFF87A29755ED523A6 /* NetworkMessages.swift */,
+				013D01CB7429607B368BB3EA /* Player.swift */,
+				83E005D8423AD3A5BDB5B995 /* PlayerTitle.swift */,
+				F0A992FC3D4A5E4906F9137F /* ProfilePic.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D905B79BB53628901F695B66 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				C661FD5D8C48670B957A2765 /* GameViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		67EAB085B54CBB2CE6D367D1 /* BoozeMoose */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7DA1A7EC0BAD19DB1F39A37B /* Build configuration list for PBXNativeTarget "BoozeMoose" */;
+			buildPhases = (
+				9E04BB7697EB14912650CBA0 /* Sources */,
+				5B5EAA7E65D48CE790955CEF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BoozeMoose;
+			packageProductDependencies = (
+			);
+			productName = BoozeMoose;
+			productReference = E25AD4066770B4C636FE7013 /* BoozeMoose.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		36B4C523C2FF6EBFB5BF38D4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 5E6654EA14BBEAB5C036D156 /* Build configuration list for PBXProject "BoozeMoose" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = B7336B65E4D2B68B056D63AF;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				67EAB085B54CBB2CE6D367D1 /* BoozeMoose */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5B5EAA7E65D48CE790955CEF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				589082D720D8A0A56DEA033E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9E04BB7697EB14912650CBA0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8104F71659B1E0D3229661AE /* AgeDisclaimerView.swift in Sources */,
+				C29701BE371B0FA175887F07 /* AnimatedBackgroundView.swift in Sources */,
+				6DB243C4F317EABF7CA46A54 /* BoozeMooseApp.swift in Sources */,
+				CB748187914745BF0DEDBC08 /* BoozeMooseEventView.swift in Sources */,
+				ADB8A6B81BABC7D260224F1D /* ConfettiView.swift in Sources */,
+				B91774BED1133B47FC530501 /* GameEngine.swift in Sources */,
+				E452C5706A5E6C317F77414E /* GameOverView.swift in Sources */,
+				92B0DE0FEA63B158399DD726 /* GameState.swift in Sources */,
+				08825CE78BE73FF4CB3319A4 /* GameView.swift in Sources */,
+				335B997BA275C83FA874A7DC /* GameViewModel.swift in Sources */,
+				CFB13EB97326723A9B7A9B7F /* GulpDistributionView.swift in Sources */,
+				FAAABFCC788AF388DEF431B1 /* HostSetupView.swift in Sources */,
+				DED36CE579E656251E690098 /* JoinPartyView.swift in Sources */,
+				6B5F7AC84AB1DE6CD7DA7854 /* LeaderboardView.swift in Sources */,
+				DBD0C3024007526E7AA4A47E /* LobbyView.swift in Sources */,
+				5F4840780B9BBB61D00DCB24 /* MainMenuView.swift in Sources */,
+				992CA7918D96C94283E0A715 /* MiniGameContainerView.swift in Sources */,
+				9AC48576ED3DAC7A4D453D42 /* MiniGameResultView.swift in Sources */,
+				D39FAD4C6FF1534DD309A81B /* MultipeerService.swift in Sources */,
+				1ED13FEE1370A56F7D593A8A /* NetworkMessages.swift in Sources */,
+				AE448ACCA62BC54876231500 /* Player.swift in Sources */,
+				515C4AF0B190876A4E7A996A /* PlayerTitle.swift in Sources */,
+				1B309434D371C17746AC6482 /* ProfilePic.swift in Sources */,
+				BDE0390C762A0BA844F2A887 /* ProfilePicSelectionView.swift in Sources */,
+				38150A7CB1D807179081681D /* ReactionTestView.swift in Sources */,
+				6D133DD10BCB395616DD5DCF /* RootView.swift in Sources */,
+				21F45C29043A9A9FEB035D61 /* RoundResultView.swift in Sources */,
+				215895DDA946CD8A6473AD4B /* RuleCardView.swift in Sources */,
+				5A04D3A2CF41C77E86E2F2A7 /* SoundManager.swift in Sources */,
+				114D36357E7D31655B5BC14B /* SpeedTapView.swift in Sources */,
+				B6494BCD8E37B8322B67B313 /* TiltBalanceView.swift in Sources */,
+				AB95CBC670043CFA343E0A06 /* TurnIntroView.swift in Sources */,
+				0E98D557F311D287C081D37B /* TurnView.swift in Sources */,
+				1A27E5C4FA9A29DDD4DB4C74 /* WouldYouRatherView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		15BBEE04BCE6353CC9158CD2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = BoozeMoose/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.oliverzandieh.boozemoose;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		71BEC5810A612185E107FE2C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = BoozeMoose/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.oliverzandieh.boozemoose;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A41A436CCF6A8C669010162D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		ED811B6B2D778EC8E68D6D53 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5E6654EA14BBEAB5C036D156 /* Build configuration list for PBXProject "BoozeMoose" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A41A436CCF6A8C669010162D /* Debug */,
+				ED811B6B2D778EC8E68D6D53 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7DA1A7EC0BAD19DB1F39A37B /* Build configuration list for PBXNativeTarget "BoozeMoose" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				71BEC5810A612185E107FE2C /* Debug */,
+				15BBEE04BCE6353CC9158CD2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 36B4C523C2FF6EBFB5BF38D4 /* Project object */;
+}
